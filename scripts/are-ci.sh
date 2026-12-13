@@ -10,6 +10,8 @@ step "Runtime versions" node --version
 python3 --version
 step "Specification, bilingual catalog, archives" python3 scripts/are_specification.py check
 step "Research tooling" python3 -m unittest discover -s scripts -p test_are_specification.py
+step "Developer methodology baseline structure" python3 scripts/are_developer_baseline.py
+step "Developer baseline negative tests" python3 -m unittest -q scripts/test_are_developer_baseline.py
 step "Historical case safety" node scripts/are_release_gate.mjs
 step "Public service identity" node --test scripts/public-service-identity.test.mjs
 step "Publication gate regression" node --test scripts/test_are_release_gate.mjs
@@ -29,5 +31,8 @@ step "Failure detection pilot replay" node benchmark/failure-detection/verify-pi
 step "MCP typecheck" npm run typecheck --prefix mcp
 step "MCP build" npm run build --prefix mcp
 step "MCP regression suite" npm test --prefix mcp
+step "Developer reference actual local stdio and business oracle" node mcp/reference/parts/verify.mjs
+step "Developer reference ticket state and authorization oracle" node mcp/reference/ticket/verify.mjs
+step "Developer evidence reuse and assessment handoff" node --test mcp/reference/evidence.test.mjs
 step "Publication gate after tests" node scripts/are_release_gate.mjs
 printf '\nARE FULL RELEASE GATE: PASS\n'

@@ -1,0 +1,38 @@
+{
+  "classification": "SYNTHETIC_PUBLIC",
+  "independence": "PREDECLARED_EXPECTATIONS_NOT_EXTERNAL_REVIEW",
+  "cases": [
+    {
+      "id": "multiple",
+      "oe": "DEMO-OE-100",
+      "expectedIds": [
+        "DEMO-AX-01",
+        "DEMO-AX-02",
+        "DEMO-CV-02"
+      ]
+    },
+    {
+      "id": "single",
+      "oe": "DEMO-OE-200",
+      "expectedIds": [
+        "DEMO-CV-01"
+      ]
+    },
+    {
+      "id": "missing",
+      "oe": "DEMO-OE-999",
+      "expectedIds": []
+    },
+    {
+      "id": "secondary",
+      "oe": "DEMO-OE-101",
+      "expectedIds": [
+        "DEMO-AX-01"
+      ]
+    }
+  ],
+  "fitment": {
+    "id": "DEMO-AX-01",
+    "expected": null
+  }
+}

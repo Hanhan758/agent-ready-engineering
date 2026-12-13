@@ -24,6 +24,7 @@ export const SERVER_VERSION = "0.16.0";
 const BASE_INSTRUCTIONS = [
   "ARE — Agent-Ready Engineering. Canonical service: https://are.world2.co/mcp. The current MCP product profile uses 32 version-pinned criteria, evidence protocol V5.5. Other product objects have a separate experimental native profile; adopter governance has a 23-rule offline pilot. None is certification.",
   "Working ARE specification S01–S10 is available through are_list_documents and are_get_document. English is canonical; Chinese is informative. These documents are working drafts, not a new profile or certification.",
+  "For engineering new software, read ARE-D01 multilayer architecture and ARE-D02 developer guide through are_get_document. Local developer evidence is not an official assessment finding.",
   "Read are_get_assessment_scope first; are_list_checks and are_get_check are the MCP catalog; are_get_criteria retrieves profile-specific protocols. No retired mixed maturity checks or historical score conversion.",
   "Public network discovery is not assessment. A public endpoint is a selection policy for automated batch work, not a general eligibility requirement. Local stdio, ordinary software and infrastructure must be evaluated through their authorized execution surface; never invent MCP traces or force a public endpoint.",
   "For a project assessment use are_assessment_guide, then the scoped task workflow if available. Distinguish PROJECT_SELF from ARE_INDEPENDENT; neither is automatically reviewer verified.",
