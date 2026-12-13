@@ -27,6 +27,9 @@ step "Intake, safety and method benchmark" node --test functions/are-intake/*.te
 step "Failure detection research fixture" node --test benchmark/failure-detection/fixture.test.mjs
 step "Failure detection v0.2" node --test benchmark/failure-detection/v02/v02.test.mjs
 step "Failure detection v0.2 pilot replay" node benchmark/failure-detection/v02/verify-pilot.mjs
+step "Shared evidence contract and methodology links" node --test evidence/shared/*.test.mjs
+step "Historical claim outcome replay" node benchmark/failure-detection/v03/replay.mjs
+step "Shared evidence vectors" bash -c 'diff -u evidence/shared/vectors.json <(node evidence/shared/vectors.mjs)'
 step "Failure detection pilot replay" node benchmark/failure-detection/verify-pilot.mjs
 step "MCP typecheck" npm run typecheck --prefix mcp
 step "MCP build" npm run build --prefix mcp
@@ -34,5 +37,7 @@ step "MCP regression suite" npm test --prefix mcp
 step "Developer reference actual local stdio and business oracle" node mcp/reference/parts/verify.mjs
 step "Developer reference ticket state and authorization oracle" node mcp/reference/ticket/verify.mjs
 step "Developer evidence reuse and assessment handoff" node --test mcp/reference/evidence.test.mjs
+step "Developer ticket actual local MCP" node --test mcp/reference/ticket/interop.test.mjs
+step "Reference host-bound assessment handoff" node --test mcp/reference/shared-handoff.test.mjs
 step "Publication gate after tests" node scripts/are_release_gate.mjs
 printf '\nARE FULL RELEASE GATE: PASS\n'

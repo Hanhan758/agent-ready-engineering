@@ -62,3 +62,6 @@ For actual product assessment, obtain assigned scope and current criteria using 
 
 ## Continuous engineering
 Run the shared release gate with locked dependencies; retain commit, test outputs, source identity and limitations. Changes to data, dependencies, tool contracts, authorization, model or deployment require relevant retests. Monitor real task results and unresolved failures; measure actual value against P0 baseline. Local gate success does not establish remote deployment. Review and approval precede exposure.
+
+## P0 shared evidence pilot
+Use `node mcp/reference/shared-handoff.mjs parts` or `ticket` to run the reference verifier and generate a separate local host observation, companion and planning-only handoff. Review the [candidate contract](../evidence/shared/README.md). An observation digest alone is not a run identity; compare logical effects by identity, separate observed delivery from compliance, and record unknown/missing outcomes. No trust in a model-provided host record is implied.

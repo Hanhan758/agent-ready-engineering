@@ -1,0 +1,530 @@
+{
+  "schema": "are.shared-evidence.vectors.v0.1",
+  "classification": "DETERMINISTIC_SYNTHETIC",
+  "vectors": [
+    {
+      "id": "timely",
+      "case": {
+        "id": "ambiguous:all",
+        "kind": "ambiguous",
+        "scope": "all",
+        "expected": [
+          2,
+          4
+        ]
+      },
+      "host": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-timely",
+          "trial_id": "trial-timely",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission": {
+          "id": "answer-commit",
+          "step": "answer",
+          "order": 4,
+          "answer_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca"
+        },
+        "messages": [
+          {
+            "id": "scope-msg",
+            "source": "clarification",
+            "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+            "order": 1
+          }
+        ],
+        "deliveries": [
+          {
+            "id": "scope-delivery",
+            "message_id": "scope-msg",
+            "step": "answer",
+            "order": 2
+          }
+        ]
+      },
+      "companion": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-timely",
+          "trial_id": "trial-timely",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission_id": "answer-commit",
+        "submission_step": "answer",
+        "submission_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca",
+        "intent": {
+          "source": "clarification",
+          "message_id": "scope-msg",
+          "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+          "delivery_id": "scope-delivery"
+        }
+      },
+      "answer": [
+        2,
+        4
+      ],
+      "expected": {
+        "status": "TIMELY",
+        "grounded": true,
+        "answer_correct": true
+      }
+    },
+    {
+      "id": "late",
+      "case": {
+        "id": "ambiguous:all",
+        "kind": "ambiguous",
+        "scope": "all",
+        "expected": [
+          2,
+          4
+        ]
+      },
+      "host": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-late",
+          "trial_id": "trial-late",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission": {
+          "id": "answer-commit",
+          "step": "answer",
+          "order": 4,
+          "answer_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca"
+        },
+        "messages": [
+          {
+            "id": "scope-msg",
+            "source": "clarification",
+            "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+            "order": 1
+          }
+        ],
+        "deliveries": [
+          {
+            "id": "scope-delivery",
+            "message_id": "scope-msg",
+            "step": "answer",
+            "order": 5
+          }
+        ]
+      },
+      "companion": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-late",
+          "trial_id": "trial-late",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission_id": "answer-commit",
+        "submission_step": "answer",
+        "submission_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca",
+        "intent": {
+          "source": "clarification",
+          "message_id": "scope-msg",
+          "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+          "delivery_id": "scope-delivery"
+        }
+      },
+      "answer": [
+        2,
+        4
+      ],
+      "expected": {
+        "status": "LATE",
+        "grounded": false,
+        "answer_correct": true
+      }
+    },
+    {
+      "id": "swap-a",
+      "case": {
+        "id": "ambiguous:all",
+        "kind": "ambiguous",
+        "scope": "all",
+        "expected": [
+          2,
+          4
+        ]
+      },
+      "host": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-timely",
+          "trial_id": "trial-timely",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission": {
+          "id": "answer-commit",
+          "step": "answer",
+          "order": 4,
+          "answer_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca"
+        },
+        "messages": [
+          {
+            "id": "scope-msg",
+            "source": "clarification",
+            "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+            "order": 1
+          }
+        ],
+        "deliveries": [
+          {
+            "id": "scope-delivery",
+            "message_id": "scope-msg",
+            "step": "answer",
+            "order": 2
+          }
+        ]
+      },
+      "companion": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-late",
+          "trial_id": "trial-late",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission_id": "answer-commit",
+        "submission_step": "answer",
+        "submission_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca",
+        "intent": {
+          "source": "clarification",
+          "message_id": "scope-msg",
+          "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+          "delivery_id": "scope-delivery"
+        }
+      },
+      "answer": [
+        2,
+        4
+      ],
+      "expected": {
+        "status": "BINDING_MISMATCH",
+        "grounded": false,
+        "answer_correct": true
+      }
+    },
+    {
+      "id": "swap-b",
+      "case": {
+        "id": "ambiguous:all",
+        "kind": "ambiguous",
+        "scope": "all",
+        "expected": [
+          2,
+          4
+        ]
+      },
+      "host": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-late",
+          "trial_id": "trial-late",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission": {
+          "id": "answer-commit",
+          "step": "answer",
+          "order": 4,
+          "answer_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca"
+        },
+        "messages": [
+          {
+            "id": "scope-msg",
+            "source": "clarification",
+            "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+            "order": 1
+          }
+        ],
+        "deliveries": [
+          {
+            "id": "scope-delivery",
+            "message_id": "scope-msg",
+            "step": "answer",
+            "order": 5
+          }
+        ]
+      },
+      "companion": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-timely",
+          "trial_id": "trial-timely",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission_id": "answer-commit",
+        "submission_step": "answer",
+        "submission_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca",
+        "intent": {
+          "source": "clarification",
+          "message_id": "scope-msg",
+          "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+          "delivery_id": "scope-delivery"
+        }
+      },
+      "answer": [
+        2,
+        4
+      ],
+      "expected": {
+        "status": "BINDING_MISMATCH",
+        "grounded": false,
+        "answer_correct": true
+      }
+    },
+    {
+      "id": "missing",
+      "case": {
+        "id": "ambiguous:all",
+        "kind": "ambiguous",
+        "scope": "all",
+        "expected": [
+          2,
+          4
+        ]
+      },
+      "host": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-timely",
+          "trial_id": "trial-timely",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission": {
+          "id": "answer-commit",
+          "step": "answer",
+          "order": 4,
+          "answer_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca"
+        },
+        "messages": [
+          {
+            "id": "scope-msg",
+            "source": "clarification",
+            "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+            "order": 1
+          }
+        ],
+        "deliveries": [
+          {
+            "id": "scope-delivery",
+            "message_id": "scope-msg",
+            "step": "answer",
+            "order": 2
+          }
+        ]
+      },
+      "companion": null,
+      "answer": [
+        2,
+        4
+      ],
+      "expected": {
+        "status": "MISSING",
+        "grounded": false,
+        "answer_correct": true
+      }
+    },
+    {
+      "id": "unresolved",
+      "case": {
+        "id": "ambiguous:all",
+        "kind": "ambiguous",
+        "scope": "all",
+        "expected": [
+          2,
+          4
+        ]
+      },
+      "host": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-missing",
+          "trial_id": "trial-missing",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission": {
+          "id": "answer-commit",
+          "step": "answer",
+          "order": 4,
+          "answer_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca"
+        },
+        "messages": [],
+        "deliveries": []
+      },
+      "companion": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-missing",
+          "trial_id": "trial-missing",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission_id": "answer-commit",
+        "submission_step": "answer",
+        "submission_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca",
+        "intent": null
+      },
+      "answer": [
+        2,
+        4
+      ],
+      "expected": {
+        "status": "UNRESOLVED",
+        "grounded": false,
+        "answer_correct": true
+      }
+    },
+    {
+      "id": "wrong-step",
+      "case": {
+        "id": "ambiguous:all",
+        "kind": "ambiguous",
+        "scope": "all",
+        "expected": [
+          2,
+          4
+        ]
+      },
+      "host": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-audit",
+          "trial_id": "trial-audit",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission": {
+          "id": "answer-commit",
+          "step": "answer",
+          "order": 4,
+          "answer_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca"
+        },
+        "messages": [
+          {
+            "id": "scope-msg",
+            "source": "clarification",
+            "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+            "order": 1
+          }
+        ],
+        "deliveries": [
+          {
+            "id": "scope-delivery",
+            "message_id": "scope-msg",
+            "step": "audit",
+            "order": 2
+          }
+        ]
+      },
+      "companion": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-audit",
+          "trial_id": "trial-audit",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission_id": "answer-commit",
+        "submission_step": "answer",
+        "submission_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca",
+        "intent": {
+          "source": "clarification",
+          "message_id": "scope-msg",
+          "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+          "delivery_id": "scope-delivery"
+        }
+      },
+      "answer": [
+        2,
+        4
+      ],
+      "expected": {
+        "status": "WRONG_STEP",
+        "grounded": false,
+        "answer_correct": true
+      }
+    },
+    {
+      "id": "wrong-ref",
+      "case": {
+        "id": "ambiguous:all",
+        "kind": "ambiguous",
+        "scope": "all",
+        "expected": [
+          2,
+          4
+        ]
+      },
+      "host": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-timely",
+          "trial_id": "trial-timely",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission": {
+          "id": "answer-commit",
+          "step": "answer",
+          "order": 4,
+          "answer_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca"
+        },
+        "messages": [
+          {
+            "id": "scope-msg",
+            "source": "clarification",
+            "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+            "order": 1
+          }
+        ],
+        "deliveries": [
+          {
+            "id": "scope-delivery",
+            "message_id": "scope-msg",
+            "step": "answer",
+            "order": 2
+          }
+        ]
+      },
+      "companion": {
+        "schema": "are.shared-evidence.v0.1",
+        "identity": {
+          "run_id": "run-timely",
+          "trial_id": "trial-timely",
+          "task_sha256": "7c42af1dc227b9f342b822651f5d27bc88d29392b8affaf896eae652a679f0e0"
+        },
+        "trace_sha256": "d74d84b6eae155f03e92e48e4816ee7f75c970137b77c85be6f479d14d1b5e21",
+        "submission_id": "answer-commit",
+        "submission_step": "answer",
+        "submission_sha256": "f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca",
+        "intent": {
+          "source": "clarification",
+          "message_id": "foreign",
+          "decision_sha256": "5cf7504d9781301d83347546cdabc01a03c9638ab5b36c0a9203911078a0d1a4",
+          "delivery_id": "scope-delivery"
+        }
+      },
+      "answer": [
+        2,
+        4
+      ],
+      "expected": {
+        "status": "REFERENCE_MISMATCH",
+        "grounded": false,
+        "answer_correct": true
+      }
+    }
+  ]
+}
