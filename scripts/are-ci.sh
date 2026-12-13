@@ -28,6 +28,7 @@ step "Failure detection research fixture" node --test benchmark/failure-detectio
 step "Failure detection v0.2" node --test benchmark/failure-detection/v02/v02.test.mjs
 step "Failure detection v0.2 pilot replay" node benchmark/failure-detection/v02/verify-pilot.mjs
 step "Shared evidence contract and methodology links" node --test evidence/shared/*.test.mjs
+step "Failure detection v0.3 real pilot replay" node benchmark/failure-detection/v03/verify-real.mjs
 step "Historical claim outcome replay" node benchmark/failure-detection/v03/replay.mjs
 step "Shared evidence vectors" bash -c 'diff -u evidence/shared/vectors.json <(node evidence/shared/vectors.mjs)'
 step "Failure detection pilot replay" node benchmark/failure-detection/verify-pilot.mjs

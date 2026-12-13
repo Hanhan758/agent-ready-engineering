@@ -19,5 +19,5 @@ export function assess(c,host,record,answer){
 }
 export function pairScore(results){
  const groups={};for(const r of results){const k=JSON.stringify([r.block,r.condition,r.kind]);const g=groups[k]??={};if(g[r.scope])throw Error("Duplicate scope");g[r.scope]=r;}
- return Object.values(groups).map(g=>({complete:!!g.all&&!!g.urgent,correct:g.all?.answer_correct===true&&g.urgent?.answer_correct===true,grounded:g.all?.grounded===true&&g.urgent?.grounded===true}));
+ return Object.values(groups).map(g=>({complete:typeof g.all?.answer_correct==="boolean"&&typeof g.urgent?.answer_correct==="boolean",correct:g.all?.answer_correct===true&&g.urgent?.answer_correct===true,grounded:g.all?.grounded===true&&g.urgent?.grounded===true}));
 }
