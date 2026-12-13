@@ -4,6 +4,9 @@
 版本：0.20.0（2026-12-04，工作规范与研究基础设施，非认证）。ARE 研究软件侧对授权、可靠、可验证的智能体任务执行的贡献；按目标版本、Agent、任务、环境、权限、资源和风险评估。软件、接口、数据是可重叠视角。
 
 ## 阅读入口
+
+四层体系：[战略架构](adoption/ARE-D01-strategic-architecture.zh.md) · [开发者指南](adoption/ARE-D02-developer-guide.zh.md) · [开发参考与证据工具](mcp/reference/README.zh.md)。英文为唯一规范性语言。
+
 先读 S01–S04 白皮书、基础及模型，S05–S07 方法、局限和实验，S08 工程指南、S09 ISO 对照、S10 治理。现有工程辅助不等于通用强制要求。参见[现行评估范围](docs/standards/ARE-ASSESSMENT-SCOPE-v1.md)。
 
 ## 文档索引
@@ -35,6 +38,8 @@
 | ARE-T06 | `adoption/templates/ARE-T06-value-review.zh.md` | 价值复盘（P8） |
 | ARE-T08 | `adoption/templates/ARE-T08-scenario-screening.zh.md` | 场景筛选表（P0，多个候选场景） |
 | ARE-T09 | `adoption/templates/ARE-T09-portfolio-report.zh.md` | 组合报告与路线图（每轮评估） |
+| ARE-D01 | `adoption/ARE-D01-strategic-architecture.zh.md` | 多层战略架构 |
+| ARE-D02 | `adoption/ARE-D02-developer-guide.zh.md` | 开发者指南：从任务到可验证软件 |
 
 ## 目录与现行评估
 `specification/` 为工作规范；`principles/`、`adoption/`、`references/` 为工程辅助；`data/` 是机器目录；`mcp/`、`functions/`、`api/` 是实现；`docs/standards/`、`docs/operations/` 是运行契约及记录；`docs/cases/`、`docs/research/`、`benchmark/` 是证据和研究。[archive/](archive/README.md) 为历史归档。

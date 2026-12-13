@@ -1,0 +1,38 @@
+{
+  "classification": "SYNTHETIC_PUBLIC",
+  "records": [
+    {
+      "id": "DEMO-AX-01",
+      "category": "axle",
+      "oe": [
+        "DEMO-OE-100",
+        "DEMO-OE-101"
+      ],
+      "fitment": null
+    },
+    {
+      "id": "DEMO-AX-02",
+      "category": "axle",
+      "oe": [
+        "DEMO-OE-100"
+      ],
+      "fitment": "Fictional vehicle B"
+    },
+    {
+      "id": "DEMO-CV-01",
+      "category": "cv-joint",
+      "oe": [
+        "DEMO-OE-200"
+      ],
+      "fitment": "Fictional vehicle C"
+    },
+    {
+      "id": "DEMO-CV-02",
+      "category": "cv-joint",
+      "oe": [
+        "DEMO-OE-100"
+      ],
+      "fitment": null
+    }
+  ]
+}

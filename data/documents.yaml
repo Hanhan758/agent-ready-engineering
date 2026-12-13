@@ -157,3 +157,15 @@ documents:
     title: {en: "Portfolio Report and Roadmap", zh: "组合报告与路线图（Portfolio Report and Roadmap）"}
     summary: {en: "Portfolio Report and Roadmap (each assessment round)", zh: "组合报告与路线图（每轮评估）"}
     reading_order: 16
+  - id: ARE-D01
+    path: "adoption/ARE-D01-strategic-architecture.md"
+    path_zh: "adoption/ARE-D01-strategic-architecture.zh.md"
+    title: {en: "Multilayer strategic architecture", zh: "多层战略架构"}
+    summary: {en: "Multilayer strategic architecture", zh: "多层战略架构"}
+    reading_order: null
+  - id: ARE-D02
+    path: "adoption/ARE-D02-developer-guide.md"
+    path_zh: "adoption/ARE-D02-developer-guide.zh.md"
+    title: {en: "Developer guide: task to verified software", zh: "开发者指南：从任务到可验证软件"}
+    summary: {en: "Developer guide: task to verified software", zh: "开发者指南：从任务到可验证软件"}
+    reading_order: null

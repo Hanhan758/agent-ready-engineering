@@ -6,6 +6,9 @@ Version: 0.20.0 (2026-12-04; working specification and research infrastructure; 
 ARE studies software-side contributions to authorized, reliable and verifiable task completion. Readiness is task-, agent-, version-, environment-, authorization-, resource- and risk-conditioned. Software, interfaces and data are overlapping perspectives.
 
 ## Start here
+
+Four layers: [strategic architecture](adoption/ARE-D01-strategic-architecture.md) · [developer guide](adoption/ARE-D02-developer-guide.md) · [developer references and evidence toolkit](mcp/reference/README.md). Working guidance; no certification.
+
 Read the working whitepaper and foundations (S01–S04), methodology and limitations (S05–S07), engineering guidance (S08), ISO mapping (S09), and governance (S10). Existing planning documents are implementation aids, not universal requirements. See [current scope and evidence profiles](docs/standards/ARE-ASSESSMENT-SCOPE-v1.md).
 
 ## Document index
@@ -37,6 +40,8 @@ Read the working whitepaper and foundations (S01–S04), methodology and limitat
 | ARE-T06 | `adoption/templates/ARE-T06-value-review.md` | Value Review (P8) |
 | ARE-T08 | `adoption/templates/ARE-T08-scenario-screening.md` | Scenario Screening (P0, many candidates) |
 | ARE-T09 | `adoption/templates/ARE-T09-portfolio-report.md` | Portfolio Report and Roadmap (each assessment round) |
+| ARE-D01 | `adoption/ARE-D01-strategic-architecture.md` | Multilayer strategic architecture |
+| ARE-D02 | `adoption/ARE-D02-developer-guide.md` | Developer guide: task to verified software |
 
 ## Repository structure
 - `specification/`: working specification, foundations, quality, assessment, engineering and governance.
