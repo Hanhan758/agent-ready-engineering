@@ -30,3 +30,6 @@ M0 基线与旧表述清理；D0 指南与可运行 MCP 参考项目、负向测
 
 ## 治理
 英文唯一规范，中文版本跟踪英文；沿用现有目录、ID、profile 和发布流程，不新增历史评分回退，不修改历史证据。源码、本地执行、生产部署、独立模型实验必须分别报告；本地开发证据不是正式评估提交。
+
+## P0 证据闭环试点（2026-12-13）
+英文候选协议见 [Shared Evidence Contract](../evidence/shared/README.md)，证据链接登记见 [ledger](methodology-evidence-ledger.json)。不提升原有命题状态，不将本地证据变成正式评估。两域试点保留 UNKNOWN，Benchmark 区分声明、结果、证据传递与实际遵循。

@@ -1,0 +1,11 @@
+{
+ "schema":"are.methodology-evidence-links.v0.1","status":"WORKING_DRAFT","scientific_validation":false,
+ "entries":[
+ {"id":"E01","claims":["F1","F5"],"type":"ARE_REPLAY","reference":"benchmark/failure-detection/v03/replay.mjs","observation":"Identical observations may have different truth; claim/outcome cells differ even when aggregate counts agree.","limit":"Exploratory synthetic cases; no general validity."},
+ {"id":"E02","claims":["F1","F5"],"type":"EXTERNAL_REPORTED","reference":"https://github.com/aaif/wg-accuracy-and-reliability/issues/22#issuecomment-7635861166","observation":"Radiolaria reports prior-context delivery versus use; six deterministic runs.","limit":"External report not independently rerun by ARE."},
+ {"id":"E03","claims":["F1","F5","RQ6"],"type":"EXTERNAL_REPORTED","reference":"https://github.com/aaif/wg-accuracy-and-reliability/issues/22#issuecomment-7654223699","observation":"RumoKit reports 36 sessions and both configurations 0/3 grounded ambiguous pairs.","limit":"Small external exploratory report, raw evidence not independently checked by ARE."},
+ {"id":"E04","claims":["F5"],"type":"ARE_SYNTHETIC_CONTROL","reference":"evidence/shared/vectors.json","observation":"Identical-trace companion swaps rejected against separate host binding; answer verdict unchanged.","limit":"Trusted synthetic host; no host authentication or production attestation."},
+ {"id":"E05","claims":["F4","F5"],"type":"ARE_SYNTHETIC_CONTROL","reference":"evidence/shared/contract.test.mjs","observation":"Logical effect multiplicity detects missing and extra effects despite equal totals.","limit":"Synthetic check, inspired by durable execution PR 18; no production engine."},
+ {"id":"E06","claims":["F3","F4"],"type":"EXTERNAL_REPORTED","reference":"https://github.com/aaif/wg-accuracy-and-reliability/issues/21","observation":"Queued write after revocation and missing-observation controls.","limit":"External reported reproduction; no ARE execution."}
+ ]
+}

@@ -64,3 +64,6 @@ See [the initial real-agent pilot](results/PILOT-2026-12-10.md) and replayable s
 
 ## v0.2 research extension
 See [seeded experimental plans, intent and silent-fallback controls](v02/README.md). The original v0.1 pilot remains unchanged.
+
+## v0.3 P0 candidate
+[Shared evidence contract](../../evidence/shared/README.md), paired intent case registry, run-bound swap vectors and claim/outcome replay. The historical pilots are unchanged. See v03 for new engineering controls; real-agent evidence is separately identified.

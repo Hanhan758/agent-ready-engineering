@@ -1,0 +1,14 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Candidate shared companion evidence",
+ "type":"object","additionalProperties":false,
+ "required":["schema","identity","trace_sha256","submission_id","submission_step","submission_sha256","intent"],
+ "properties":{
+  "schema":{"const":"are.shared-evidence.v0.1"},
+  "identity":{"type":"object","additionalProperties":false,"required":["run_id","trial_id","task_sha256"],"properties":{"run_id":{"type":"string","minLength":1},"trial_id":{"type":"string","minLength":1},"task_sha256":{"$ref":"#/$defs/hash"}}},
+  "trace_sha256":{"$ref":"#/$defs/hash"},
+  "submission_id":{"type":"string","minLength":1},"submission_step":{"type":"string","minLength":1},"submission_sha256":{"$ref":"#/$defs/hash"},
+  "intent":{"oneOf":[{"type":"null"},{"type":"object","additionalProperties":false,"required":["source","message_id","decision_sha256","delivery_id"],"properties":{"source":{"enum":["request","prior_context","clarification"]},"message_id":{"type":"string","minLength":1},"decision_sha256":{"$ref":"#/$defs/hash"},"delivery_id":{"type":"string","minLength":1}}}]}
+ },
+ "$defs":{"hash":{"type":"string","pattern":"^[a-f0-9]{64}$"}}
+}

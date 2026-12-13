@@ -68,3 +68,6 @@ Specification remains in specification/, adoption guides and claim ledger in ado
 
 ## Verification boundaries
 This architecture originates in the 2026-12-13 strategic discussion and S02/S05/S07/S08/A01, current scope, and failure detection documentation. It is an engineering plan, not a scientific result or certification. Runtime, deployment and independent model evidence must be reported separately. Public service and product profile changes require their own review.
+
+## P0 evidence loop (candidate extension, 2026-12-13)
+The [shared evidence contract](../evidence/shared/README.md) and [methodology evidence links](methodology-evidence-ledger.json) connect F1/F3/F4/F5 to controlled counterexamples and attributed external reports without revising the baseline's claim statuses. The [developer host-bound handoff](../mcp/reference/shared-handoff.mjs) demonstrates candidate evidence for two domains; all formal findings remain UNKNOWN. The benchmark separates claim/outcome matrices and decision delivery from answer correctness. This is a scoped pilot, not a validated security mechanism or formal assessment schema.
