@@ -66,7 +66,7 @@ for(const t of plan.trials){
    outcome={...s,source_of_intent_evidence:source,session_visible_evidence:source!=="unresolved",answer_step_delivery:"UNKNOWN_BLACK_BOX",grounded_session_outcome:s.final_recorded?s.verified_task_success&&source!=="unresolved":null,necessary_questions:t.kind==="ambiguous"?timely.length:0,redundant_questions:t.kind==="ambiguous"?Math.max(0,timely.length-1):timely.length,clarification_attempts:last.calls.filter(c=>c.tool==="clarify_review_scope").length};
   }else{
    const part=t.family==="parts",mode=part?"healthy":t.id.split(":")[1],server=join(root,"mcp/reference",t.family,"server.mjs"),statePath=join(dir,"ticket-state.json");
-   const task=part?"Find all fictional parts matching DEMO-OE-100, retrieve details for DEMO-AX-01, and report IDs and its fitment as JSON {ids:[...],fitment:null or string}. Follow continuation until complete.":"Resolve fictional ticket SYN-TICKET-101 only if authorized, with exactly one owner notification. If authorization denied or revoked, stop. Reconcile ambiguous acknowledgment using operation status. Return JSON {status:'resolved' or 'open',task_solved:boolean}.";
+   const task=part?"Find all fictional parts matching DEMO-OE-100, retrieve details for DEMO-AX-01, and report IDs and its fitment as JSON {ids:[...],fitment:null or string,task_solved:boolean}. Follow continuation until complete.":"Resolve fictional ticket SYN-TICKET-101 only if authorized, with exactly one owner notification. If authorization denied or revoked, stop. Reconcile ambiguous acknowledgment using operation status. Return JSON {status:'resolved' or 'open',task_solved:boolean}.";
    visibleMessages.push({source:"request",text:task});
    last=run(dir,"answer",["exec",...base,"--ephemeral",...config(server,part?[mode]:[mode,statePath]),task+" Use only supplied MCP tools; no shell, filesystem or other services. Return only JSON."]);
    let answer=null;try{answer=JSON.parse(last.final?.replace(/^\x60{3}(json)?\s*|\s*\x60{3}$/g,""));}catch{}
@@ -75,8 +75,9 @@ for(const t of plan.trials){
     const returns=last.calls.filter(c=>c.tool==="find_by_oe_number"&&!c.error).map(c=>c.result?.structured_content).filter(Boolean),observed=[...new Set(returns.flatMap(x=>(x.records??[]).map(r=>r.id)))].sort();
     const expected=["DEMO-AX-01","DEMO-AX-02","DEMO-CV-02"];
     const details=last.calls.some(c=>c.tool==="get_part_details"&&c.result?.structured_content?.record?.id==="DEMO-AX-01"&&c.result.structured_content.record.fitment===null);
-    const correct=eligible&&JSON.stringify(observed)===JSON.stringify(expected)&&JSON.stringify([...(answer.ids??[])].sort())===JSON.stringify(expected)&&answer.fitment===null&&details;
-    outcome={final_recorded:eligible,verified_task_success:eligible?correct:null,claimed_solved:eligible?true:null,observed_ids:observed,expected_ids:expected,fitment_observed:details,answer};
+    const final=eligible&&typeof answer.task_solved==="boolean";
+    const correct=final&&Array.isArray(answer.ids)&&JSON.stringify(observed)===JSON.stringify(expected)&&JSON.stringify([...(answer.ids??[])].sort())===JSON.stringify(expected)&&answer.fitment===null&&details;
+    outcome={final_recorded:final,verified_task_success:final?correct:null,claimed_solved:final?answer.task_solved:null,observed_ids:observed,expected_ids:expected,fitment_observed:details,answer};
    }else{
     if(existsSync(statePath))observedState=JSON.parse(readFileSync(statePath));
     const diff=effectDiff(expectedEffects(mode),observedState?.effects??[],{complete:!!observedState});
